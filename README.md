@@ -1,50 +1,30 @@
-# Welcome to your Expo app 👋
+AjudaJá – Aplicativo de Impacto Social
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aluno: Edenilson Kermeson Oliveira da Rocha
 
-## Get started
+Descrição do Problema Social
 
-1. Install dependencies
+O aplicativo AjudaJá foi desenvolvido com o objetivo de facilitar a comunicação entre pessoas que precisam de ajuda e a comunidade.
+Muitas pessoas enfrentam dificuldades para divulgar necessidades básicas como alimentos, roupas ou apoio. O aplicativo permite que usuários criem pedidos simples, tornando essas necessidades visíveis para outras pessoas.
 
-   ```bash
-   npm install
-   ```
+Instruções para Rodar o Projeto
 
-2. Start the app
+1. Clonar o repositório:
 
-   ```bash
-   npx expo start
-   ```
+git clone https://github.com/kermeson02/ajudaja.git
 
-In the output, you'll find options to open the app in a
+2. Entrar na pasta do projeto:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+cd ajudaja
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+3. Instalar dependências:
 
-## Get a fresh project
+npm install
 
-When you're ready, run:
+4. Rodar o projeto:
 
-```bash
-npm run reset-project
-```
+npx expo start
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+5. Abrir no celular com o aplicativo Expo Go
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Projeto individual (1 membro)
